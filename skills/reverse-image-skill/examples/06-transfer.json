@@ -1,0 +1,27 @@
+{
+  "subject": "海边书店的读者",
+  "level": "L3",
+  "medium": "illustration",
+  "source_image": "图一仅供参考线条和色块",
+  "identity": "图二人物",
+  "theme": "等待",
+  "intent": "cover",
+  "text": "潮水到来之前",
+  "ratio": "4:5",
+  "anchors": [
+    "干笔边缘",
+    "蓝灰环境中的一处暖橙"
+  ],
+  "changes": [
+    "从街口移到书店窗边",
+    "从全身改为半身",
+    "把人物由画面左侧移到右侧",
+    "将横排标题改为竖排"
+  ],
+  "vertical_text": true,
+  "scene": "临海书店的窗边，窗外可见低潮的沙滩",
+  "action": "读者把一枚橙色书签夹进书里，望向远处",
+  "palette": "蓝灰环境，以暖橙色书签引导视线",
+  "style": "干笔边缘，大片不透明色块",
+  "layout": "margin"
+}

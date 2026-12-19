@@ -1,0 +1,8 @@
+interface:
+  display_name: "王同学的生图与改图"
+  short_description: "给一句想法或两张图，做出第一版。只改你点名的地方，定稿后带走审美笔记。"
+  default_prompt: "请用 $reverse-image-skill 把我的想法做成一张图，保留我点名的细节。"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+policy:
+  allow_implicit_invocation: true
