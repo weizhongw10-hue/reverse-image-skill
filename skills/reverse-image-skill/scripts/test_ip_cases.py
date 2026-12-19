@@ -20,6 +20,13 @@ def ids(items):
 
 
 class Selector(unittest.TestCase):
+    def test_tutorial_examples_never_become_preferences(self):
+        data = [row(1, name='【虚构演示】书店海报'), row('rain-v1', name='书店海报'),
+                row(3, name='书店海报', 处理状态='虚构演示，未调用，未生成'),
+                row(4, name='书店海报', 项目='虚构演示'), row(5, name='书店海报')]
+        self.assertEqual(ids(rank(data, '书店海报')['style']), [5])
+        self.assertFalse(any(select(data, '书店海报', project='虚构演示').values()))
+
     def test_roles(self):
         data = [row(1, like='不喜欢'), row(2, like='需修改'), row(3, ip=False), row(4, out=False),
                 row(5, like='待评审')]

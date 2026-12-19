@@ -161,7 +161,9 @@ def rank(data, query='', limit=3, *, project, source_projects=(), identity_id=No
     for (owner, ident), props in records.items():
         name = clean(props.get('案例'))
         status = clean(props.get('处理状态'))
-        if not name or status == '生成失败':
+        if (not name or status == '生成失败' or owner == '虚构演示'
+                or name.startswith('【虚构演示】') or ident in ('demo-rain-v1', 'demo-rain-v2')
+                or status.startswith('虚构演示')):
             continue
         group = clean(props.get('批次'))
         label = name + ' ' + group

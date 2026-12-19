@@ -2,13 +2,41 @@
 
 **给我十张图，我一眼就能挑中喜欢的。可让我从零写出它的提示词，我还真写不出来。**
 
-所以我给你的 AI 写了[一封信](docs/letter.txt)。先一起做张图，再对着图聊，哪一处想留下，哪一处想换掉。
+我给你的 AI 写了[一封信](docs/letter.txt)。把全文发给它，你只要说出图里最喜欢的那一处，剩下的工作交给它。想先做图，直接加一句「先做图」就行。
+
+**[复制整封信](docs/letter.txt)　·　[拿建库模板 ZIP](dist/case-library.zip?raw=true)　·　[看建库流程图](docs/flow.png)　·　[看 5S 实例](skills/reverse-image-skill/references/5s-guide.md)**
+
+## 想让 AI 帮你建案例库
+
+把下面这句跟信一起发出去，选平常用得最多的一个地方。
+
+> 请帮我建一个「我的审美案例库」。先问我想存在哪里。能写就帮我建好，告诉我从哪里打开，不能写就给我可以导入的文件。默认先记文字，另外征得同意再存图。以后我说一句感受，你把原话记到我评价的那一版。每次改图另存一版。
+
+| 习惯用什么 | 对 AI 说 | 不能直接写入时 |
+| --- | --- | --- |
+| 飞书 | 请在我指定的位置建多维表格，每版一行。用附件放图，把成图设成画册封面。 | 电脑端导入 [CSV](skills/reverse-image-skill/templates/example.csv?raw=true) |
+| Notion | 请在我指定的页面下建数据库，每版一页。画廊用成图做封面。 | 设置里选导入 [CSV](skills/reverse-image-skill/templates/example.csv?raw=true) |
+| Obsidian | 请在我的仓库建「案例」「图片」文件夹，每版一篇笔记，链接到上一版。 | 解压模板包，打开 Obsidian 文件夹里的[开始.md](skills/reverse-image-skill/templates/Obsidian/开始.md) |
+| 都不用 | 请给我一张能存到手机里的案例卡。 | 保存 [Markdown 模板](skills/reverse-image-skill/templates/Obsidian/案例模板.md)，下次带上卡片和图 |
+
+[模板说明和试用方法](skills/reverse-image-skill/templates/README.md)里有空表和两条虚构的书店海报记录。CSV 只带文字，图片要另附。工具能否直写取决于 AI 拥有的连接和权限。库建好以后，另开对话，带上授权入口或笔记问一句「上次那张图，我说要留什么？拿原话和版本给我看，先别画」。
+
+## 把好看说清楚
+
+给 AI 一张参考图，说「按 5S 拆一下，每项说清看见了什么、它起什么作用、下一张怎么做。最后写成一段可用的提示词。」这五项分别看主体、风格、镜头与构图、场景、光影与色调。[龙井海报实例](skills/reverse-image-skill/references/5s-guide.md)还演示了换标题怎么只改字，换成面包海报时能借什么。
+
+<details>
+<summary>展开查看完整建库流程图</summary>
+
+![选平台，确认权限，记下原话，换个对话核对](docs/flow.png)
+
+</details>
 
 ## 先做第一张图
 
-**用普通聊天 AI**　复制[整封信](docs/letter.txt)到对话框，把你想做的图写在后面。也可以只发信，等它来问你。AI 打不开 GitHub 时，信里也写了简版做法。粘贴这封信只在当次对话中提供方法。
+**用普通聊天 AI**　复制[整封信](docs/letter.txt)到对话框，把你想做的图写在后面。也可以只发信，等它来问你。AI 打不开 GitHub 时，信里也写了完整流程。粘贴这封信只在当次对话中提供方法。
 
-**用支持 Skill 的客户端**　[下载 3.0 安装包](dist/reverse-image-skill-3.0.0.zip?raw=true)。如果从仓库首页进入，打开 ZIP 后点下载原始文件。解压后将整个 `reverse-image-skill` 文件夹放进个人技能目录，例如 `~/.agents/skills/`，或项目的 `.agents/skills/`。如果已安装旧版，先备份自己的文件。重新打开会话，在技能列表中选择 `reverse-image-skill`，或直接点名。安装后应能看到 `reverse-image-skill/SKILL.md`，不要只复制这一个文件。
+**用支持 Skill 的客户端**　[下载 3.0.1 安装包](dist/reverse-image-skill-3.0.1.zip?raw=true)。如果从仓库首页进入，打开 ZIP 后点下载原始文件。解压后将整个 `reverse-image-skill` 文件夹放进个人技能目录，例如 `~/.agents/skills/`，或项目的 `.agents/skills/`。如果已安装旧版，先备份自己的文件。重新打开会话，在技能列表中选择 `reverse-image-skill`，或直接点名。安装后应能看到 `reverse-image-skill/SKILL.md`，不要只复制这一个文件。
 
 不想下载？支持读取 GitHub 的 AI 可以直接用下面这段。
 
